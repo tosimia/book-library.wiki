@@ -4,6 +4,8 @@
 
 Read, in read, only books the user has read are displayed and a user can click on this book, and the details of the books are shown. A user can move read books to wants to read and currently reading and vice versa 
 
+1. convert pdf to normal HTML text
+
 
 # **Home layout**
 * [Layout](https://dribbble.com/shots/6935373-Reading-App-Cards/attachments/11348047?mode=media)
